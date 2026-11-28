@@ -421,9 +421,9 @@ const BIRDS = [
 {
   id:"spinus", common:"Jilguero andino", alt:"Lugano andino · Andean Siskin",
   sci:"Spinus spinescens", family:"Fringillidae", iucn:"LC", conf:"alta",
-  photos:[{img:IMG.spinescens, date:"28 nov 2026", place:SS, ind:"Comiendo semillas en los conitos verdes de un aliso: se ve la franja amarilla que cruza el ala negra"},
+  photos:[{img:IMG.spinescens3, date:"28 nov 2026", place:SS, ind:"Hembra o joven de frente, con el pecho moteado. Al principio la tomamos por una piranga escarlata: el ala negra y el amarillo confunden, pero el pico es cónico y estaba con su bandada en el mismo aliso"},
+    {img:IMG.spinescens, date:"28 nov 2026", place:SS, ind:"Comiendo semillas en los conitos verdes de un aliso: se ve la franja amarilla que cruza el ala negra"},
     {img:IMG.spinescens2, date:"28 nov 2026 · 13:35", place:SS, ind:"Hembra o joven a contraluz: pico corto y cónico, rayas en la espalda y franjas amarillas en el ala"},
-    {img:IMG.spinescens3, date:"28 nov 2026", place:SS, ind:"Hembra o joven de frente, con el pecho moteado. Al principio la tomamos por una piranga escarlata: el ala negra y el amarillo confunden, pero el pico es cónico y estaba con su bandada en el mismo aliso"},
     {img:IMG.spinus, date:"7 may 2023 · 13:50", place:SS, ind:"Macho, a contraluz. Por confirmar: la corona negra la tienen el jilguero andino y el jilguero menor; a contraluz no se ve si el ala tiene la franja amarilla del andino o el parche blanco del menor",
     exif:{Cámara:"Sony RX10 IV", Focal:"220 mm (600 eq.)", Apertura:"f/4.0", Obturación:"1/400 s", ISO:"100"}}],
   desc:"Pinzón pequeño y amarillo, de pico cónico y puntudo. El ala negra lleva una franja amarilla ancha, que lo separa del jilguero menor, cuyo parche del ala es blanco. El macho tiene la corona negra; hembras y jóvenes son verde oliva y amarillo, con rayas en la espalda. Anda en grupos que se cuelgan de los conitos de los alisos para sacarles las semillas.",
