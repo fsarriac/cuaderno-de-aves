@@ -83,6 +83,7 @@ const IMG = {
  "palmarum": "fotos/palmarum.jpg",
  "zonotrichia": "fotos/zonotrichia.jpg",
  "petechia": "fotos/petechia.jpg",
+ "fusca3": "fotos/fusca3.jpg",
  "fusca": "fotos/fusca.jpg",
  "fusca2": "fotos/fusca2.jpg",
  "spinescens": "fotos/spinescens.jpg",
@@ -189,7 +190,8 @@ const BIRDS = [
 {
   id:"setophaga-fusca", common:"Reinita gorjinaranja", alt:"Reinita naranja · Blackburnian Warbler",
   sci:"Setophaga fusca", family:"Parulidae", iucn:"LC", conf:"alta",
-  photos:[{img:IMG.fusca, date:"28 nov 2026 · 13:26", place:SS, ind:"Hembra o joven: mancha oscura en la mejilla rodeada de amarillo y dos barras blancas en el ala",
+  photos:[{img:IMG.fusca3, date:"28 nov 2026", place:SS, ind:"Hembra o joven de perfil: ceja amarilla, mancha oscura en la mejilla, barra blanca en el ala y rayas finas en los flancos"},
+    {img:IMG.fusca, date:"28 nov 2026 · 13:26", place:SS, ind:"Hembra o joven: mancha oscura en la mejilla rodeada de amarillo y dos barras blancas en el ala",
     exif:{Cámara:"Sony RX10 IV", Focal:"220 mm (600 eq.)", Apertura:"f/4.0", Obturación:"1/250 s", ISO:"160"}},
     {img:IMG.fusca2, date:"28 nov 2026 · 13:26", place:SS, ind:"Buscando insectos cabeza abajo: se ven las rayas claras de la espalda, como tirantas",
     exif:{Cámara:"Sony RX10 IV", Focal:"220 mm (600 eq.)", Apertura:"f/4.0", Obturación:"1/250 s", ISO:"125"}}],
