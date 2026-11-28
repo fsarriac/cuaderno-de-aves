@@ -86,6 +86,7 @@ const IMG = {
  "fusca3": "fotos/fusca3.jpg",
  "fusca": "fotos/fusca.jpg",
  "fusca2": "fotos/fusca2.jpg",
+ "spinescensM": "fotos/spinescensM.jpg",
  "spinescens": "fotos/spinescens.jpg",
  "spinescens2": "fotos/spinescens2.jpg",
  "spinescens3": "fotos/spinescens3.jpg",
@@ -423,7 +424,8 @@ const BIRDS = [
 {
   id:"spinus", common:"Jilguero andino", alt:"Lugano andino · Andean Siskin",
   sci:"Spinus spinescens", family:"Fringillidae", iucn:"LC", conf:"alta",
-  photos:[{img:IMG.spinescens3, date:"28 nov 2026", place:SS, ind:"Hembra o joven de frente, con el pecho moteado. Al principio la tomamos por una piranga escarlata: el ala negra y el amarillo confunden, pero el pico es cónico y estaba con su bandada en el mismo aliso"},
+  photos:[{img:IMG.spinescensM, date:"28 nov 2026", place:SS, ind:"Macho: corona negra, dorso verde oliva y franja amarilla en el ala negra. La corona negra también la tiene el jilguero menor, pero el dorso oliva y la franja amarilla son del andino"},
+    {img:IMG.spinescens3, date:"28 nov 2026", place:SS, ind:"Hembra o joven de frente, con el pecho moteado. Al principio la tomamos por una piranga escarlata: el ala negra y el amarillo confunden, pero el pico es cónico y estaba con su bandada en el mismo aliso"},
     {img:IMG.spinescens, date:"28 nov 2026", place:SS, ind:"Comiendo semillas en los conitos verdes de un aliso: se ve la franja amarilla que cruza el ala negra"},
     {img:IMG.spinescens2, date:"28 nov 2026 · 13:35", place:SS, ind:"Hembra o joven a contraluz: pico corto y cónico, rayas en la espalda y franjas amarillas en el ala"},
     {img:IMG.spinus, date:"7 may 2023 · 13:50", place:SS, ind:"Macho, a contraluz. Por confirmar: la corona negra la tienen el jilguero andino y el jilguero menor; a contraluz no se ve si el ala tiene la franja amarilla del andino o el parche blanco del menor",
