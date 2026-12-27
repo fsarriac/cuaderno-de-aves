@@ -6,11 +6,12 @@ const LUGAR = {
   nombre: "Cartagena y alrededores", corto: "Cartagena y alrededores",
   region: "la región de Cartagena", hero: "fotos/pelecanusIR.jpg"
 };
-const IMG = {}; for (const k of ["chrysomus","chrysomus2","jacana","rostrhamus","milvago","dendro","dendro2","leistes","theristicus","buteogallus","buteogallus2","thula","quiscalus","crotophaga","furnarius","bubulcus","brotogeris","brotogeris2","leucophaeus","leucophaeus2","araMG","araMG2","caracara","melanerpesMG2","melanerpesMG3","melanerpesMG4","brotogerisMG","brotogerisMG2","quiscalusMG","quiscalusMG2","quiscalusMG3","myiozetetes","melancholicus","nannopterum","nannopterum2","pelecanus","thalasseus","cocoi","cocoi2","cocoi3","cocoi4","cocoi5","cocoi6","alba","alba2","alba3","albaMG","eudocimus","pitangus","pitangus2","pitangus3","pitangus4","pitangusIR","fregataMG2","quiscalusMG4","fregataIR","fregataIR2","pelecanusIR4","pelecanus2","pelecanus3","milvago2","milvagoAR","eupsittula","eupsittula2","ara","quiscalus2","quiscalus3","pelecanusIR","pelecanusIR2","pelecanusIR3","quiscalusF","sicalisMG","pelecanusZ","pelecanusZ2","melanerpesMG","pelecanusPicada","cathartesMG","fregataJuv","fregata","fregata2","quiscalusIR","thalasseusIR","thalasseusMG","leucophaeus","melanerpesMG2","melanerpesMG3","melanerpesMG4","brotogerisMG","brotogerisMG2","quiscalusMG","quiscalusMG2","quiscalusMG3","myiozetetes","melancholicus","thalasseusMG","araMG2","pitangusIR","fregataIR","fregataIR2","pelecanusIR4","pelecanusIR5","progne","furnarius2","thulaMG","fregataMG2","fregataMG3","quiscalusMG4","milvagoAR","albaMG","eudocimus","leucophaeus2","araMG","caracara","albaCD","cocoiVuelo","nannopterum3"]) IMG[k]="fotos/"+k+".jpg";
+const IMG = {}; for (const k of ["chrysomus","chrysomus2","jacana","rostrhamus","milvago","dendro","dendro2","leistes","theristicus","buteogallus","buteogallus2","thula","quiscalus","crotophaga","furnarius","bubulcus","brotogeris","brotogeris2","leucophaeus","leucophaeus2","araMG","araMG2","caracara","melanerpesMG2","melanerpesMG3","melanerpesMG4","brotogerisMG","brotogerisMG2","quiscalusMG","quiscalusMG2","quiscalusMG3","myiozetetes","melancholicus","nannopterum","nannopterum2","pelecanus","thalasseus","cocoi","cocoi2","cocoi3","cocoi4","cocoi5","cocoi6","alba","alba2","alba3","albaMG","eudocimus","pitangus","pitangus2","pitangus3","pitangus4","pitangusIR","fregataMG2","quiscalusMG4","fregataIR","fregataIR2","pelecanusIR4","pelecanus2","pelecanus3","milvago2","milvagoAR","eupsittula","eupsittula2","ara","quiscalus2","quiscalus3","pelecanusIR","pelecanusIR2","pelecanusIR3","quiscalusF","sicalisMG","pelecanusZ","pelecanusZ2","melanerpesMG","pelecanusPicada","cathartesMG","fregataJuv","fregata","fregata2","quiscalusIR","thalasseusIR","thalasseusMG","leucophaeus","melanerpesMG2","melanerpesMG3","melanerpesMG4","brotogerisMG","brotogerisMG2","quiscalusMG","quiscalusMG2","quiscalusMG3","myiozetetes","melancholicus","thalasseusMG","araMG2","pitangusIR","fregataIR","fregataIR2","pelecanusIR4","pelecanusIR5","progne","furnarius2","thulaMG","fregataMG2","fregataMG3","quiscalusMG4","milvagoAR","albaMG","eudocimus","leucophaeus2","araMG","caracara","albaCD","cocoiVuelo","nannopterum3","ramphastos","ramphastos2","phimosusSJ","myiarchus","bubulcusSJ","sulcirostrisSJ","nuchalis","nuchalis2","melanerpesSJ"]) IMG[k]="fotos/"+k+".jpg";
 const AR = "Arjona, Bolívar";
 const CD = "Canal del Dique, Bolívar";
 const MG = "Paseo peatonal de Manga, Cartagena";
 const IR = "Islas del Rosario y Barú";
+const SJ = "San Jacinto, Montes de María";
 const HOME = {name:"Cartagena, Bolívar", lat:10.39, lon:-75.51, when:"", role:"", here:true};
 
 const BIRDS = [
@@ -61,7 +62,8 @@ const BIRDS = [
 {
   id:"melanerpes-rubricapillus", common:"Carpintero habado", alt:"Carpintero coronirrojo · Red-crowned Woodpecker",
   sci:"Melanerpes rubricapillus", family:"Picidae", iucn:"LC", conf:"alta",
-  photos:[{img:IMG.melanerpesMG, date:"", place:MG, ind:"Macho en un poste de concreto"},{img:IMG.melanerpesMG4, date:"", place:MG, ind:"Trepando un tronco, con la espalda barrada"},{img:IMG.melanerpesMG3, date:"", place:MG, ind:"En una rama seca, con la nuca naranja"},{img:IMG.melanerpesMG2, date:"", place:MG, ind:"De espaldas contra el cielo"}],
+  photos:[{img:IMG.melanerpesMG, date:"", place:MG, ind:"Macho en un poste de concreto"},{img:IMG.melanerpesMG4, date:"", place:MG, ind:"Trepando un tronco, con la espalda barrada"},{img:IMG.melanerpesMG3, date:"", place:MG, ind:"En una rama seca, con la nuca naranja"},{img:IMG.melanerpesMG2, date:"", place:MG, ind:"De espaldas contra el cielo"},
+    {img:IMG.melanerpesSJ, date:"dic 2026", place:SJ, ind:"Hembra: corona gris y solo la nuca roja; el macho tiene roja toda la corona"}],
   desc:"Dorso barrado en blanco y negro, cara y partes inferiores beige, y la corona y la nuca rojas en el macho. Es de los pocos carpinteros que se adapta bien a la ciudad.",
   diet:"Insectos y larvas que saca de la madera, frutos y néctar.",
   habitat:"Parques, jardines, manglares y bordes de bosque seco; usa postes y árboles secos para anidar.",
@@ -199,7 +201,8 @@ const BIRDS = [
 {
   id:"bubulcus-ibis", common:"Garcita del ganado", alt:"Garcilla bueyera · Cattle Egret",
   sci:"Bubulcus ibis", family:"Ardeidae", iucn:"LC", conf:"alta",
-  photos:[{img:IMG.bubulcus, date:"", place:AR, ind:"Caminando en el potrero"}],
+  photos:[{img:IMG.bubulcus, date:"", place:AR, ind:"Caminando en el potrero"},
+    {img:IMG.bubulcusSJ, date:"dic 2026", place:SJ, ind:"En plumaje no reproductivo, caminando por el pasto de un potrero"}],
   desc:"Garza blanca pequeña y rechoncha, con pico corto amarillo anaranjado. Es originaria de África: a finales del siglo XIX cruzó el Atlántico por sus propios medios, llegó a Suramérica y en pocas décadas se extendió por todo el continente siguiendo a la ganadería.",
   diet:"Saltamontes y otros insectos que espanta el ganado al caminar; también ranas y lagartijas.",
   habitat:"Potreros con ganado, campos arados y orillas de humedales.",
@@ -319,9 +322,58 @@ const BIRDS = [
   diet:"Semillas, nueces, frutos de palmas y flores. En la ciudad come frutos de almendros, mangos y palmas ornamentales.",
   habitat:"En estado silvestre, selvas húmedas, palmares de moriche y bordes de ríos de tierras bajas. En Cartagena, el grupo asilvestrado vive en la zona del puerto y se mueve por Manga y la bahía.",
   migration:null
+},
+{
+  id:"crotophaga-sulcirostris", common:"Garrapatero de pico estriado", alt:"Garrapatero · Groove-billed Ani", sci:"Crotophaga sulcirostris", family:"Cuculidae", iucn:"LC", conf:"alta",
+  photos:[{img:IMG.sulcirostrisSJ, date:"dic 2026", place:SJ, ind:"Posado en un tronco cortado: se ven los surcos del pico y la cola larga"}],
+  desc:"Negro, de cola larga y aspecto desaliñado, con un pico alto y arqueado que tiene surcos a lo largo. Se distingue del garrapatero piquiliso por esos surcos y porque el pico no forma una joroba por encima de la frente. Vive en grupos que comparten un solo nido, donde varias hembras ponen y todos ayudan a criar.",
+  diet:"Saltamontes, chinches y otros insectos, a menudo los que espanta el ganado; también lagartijas pequeñas y algunos frutos.",
+  habitat:"Potreros, matorrales y bordes de caminos de tierras bajas cálidas, sobre todo las más secas.",
+  migration:null
+},
+{
+  id:"phimosus-infuscatus", common:"Ibis de cara roja", alt:"Coquito · Bare-faced Ibis",
+  sci:"Phimosus infuscatus", family:"Threskiornithidae", iucn:"LC", conf:"alta",
+  photos:[{img:IMG.phimosusSJ, date:"dic 2026", place:SJ, ind:"Caminando por la orilla de un arroyo: cara desnuda rosada, ojo rojo y pico largo y curvo"}],
+  desc:"Ibis negro con brillo verdoso, cara desnuda rojiza y un pico largo y curvo del mismo color. Anda en parejas o grupos que caminan despacio por el lodo.",
+  diet:"Larvas, lombrices, caracoles e insectos que saca hundiendo el pico en el barro o en el pasto húmedo.",
+  habitat:"Humedales, potreros encharcados, ríos y orillas de lagunas, tanto en tierras bajas como en la Sabana de Bogotá.",
+  migration:null
+},
+{
+  id:"ramphastos-sulfuratus", common:"Tucán pico iris", alt:"Tucán pechiamarillo · Keel-billed Toucan", sci:"Ramphastos sulfuratus", family:"Ramphastidae", iucn:"LC", conf:"alta",
+  photos:[{img:IMG.ramphastos, date:"dic 2026", place:SJ, ind:"Pareja en la copa de un árbol: pico verde con franja naranja y punta roja, pecho amarillo y la mancha roja bajo la cola"},
+    {img:IMG.ramphastos2, date:"dic 2026", place:SJ, ind:"Los dos tucanes entre las ramas: uno muestra la quilla del pico, el otro la rabadilla blanca"}],
+  desc:"El tucán más fácil de reconocer: un pico enorme verde claro, con una franja naranja, la punta roja y la quilla azulada; cara y pecho amarillo limón y el resto negro, con la rabadilla blanca y una mancha roja bajo la cola. El pico parece pesado, pero es hueco y liviano.",
+  diet:"Sobre todo frutas; también insectos, lagartijas y, a veces, huevos y pichones de otras aves.",
+  habitat:"Bosques húmedos y secos de tierras bajas y piedemontes del norte de Colombia, hasta unos 1.000 m. En los Montes de María anda en parejas o grupos pequeños por las copas.",
+  migration:null
+},
+{
+  id:"campylorhynchus-nuchalis", common:"Cucarachero rayado", alt:"Cucarachero listado · Stripe-backed Wren", sci:"Campylorhynchus nuchalis", family:"Troglodytidae", iucn:"LC", conf:"alta",
+  photos:[{img:IMG.nuchalis, date:"dic 2026", place:SJ, ind:"Recorriendo una rama gruesa: dorso a rayas blancas y negras y cola barrada"},
+    {img:IMG.nuchalis2, date:"dic 2026", place:SJ, ind:"De perfil: corona rayada, ceja clara y pico largo y algo curvo"}],
+  desc:"Cucarachero grande con el dorso a rayas blancas y negras, la cola barrada, la corona rayada y una ceja clara; el pecho es blanco con puntos negros. Vive en grupos familiares que cantan a coro, y los jóvenes de crías anteriores ayudan a criar a los nuevos. Solo vive en el norte de Colombia y Venezuela.",
+  diet:"Insectos, arañas y otros invertebrados que busca entre la corteza, los líquenes y las hojas secas.",
+  habitat:"Bosques secos, sabanas arboladas y bordes de tierras bajas del norte de Colombia y Venezuela, casi siempre cerca de árboles grandes.",
+  migration:null
+},
+{
+  id:"myiarchus-sp", common:"Atrapamoscas copetón", alt:"Myiarchus · Myiarchus flycatcher", sci:"Myiarchus sp.", family:"Tyrannidae", iucn:"LC", conf:"baja",
+  confNote:"Varias especies son casi iguales: garganta gris, vientre amarillo y alas con barras claras. El pecho gris y la base clara del pico inferior apuntan al atrapamoscas copetón migratorio (M. crinitus), que pasa el invierno del norte en el Caribe; el copetón tropical (M. tyrannulus) y el de Panamá (M. panamensis) se separan sobre todo por la voz y por el color de la cola por debajo.",
+  photos:[{img:IMG.myiarchus, date:"dic 2026", place:SJ, ind:"Posado en un cable: garganta gris, vientre amarillo pálido y base clara del pico inferior"}],
+  desc:"Atrapamoscas mediano de cabeza algo despeinada, con la garganta y el pecho grises, el vientre amarillo pálido y las alas pardas con dos barras claras. Caza desde perchas a media altura, saliendo a atrapar insectos al vuelo.",
+  diet:"Insectos que caza al vuelo o arranca de las hojas; a veces frutos pequeños.",
+  habitat:"Bosques secos, bordes y potreros arbolados de tierras bajas.",
+  migration:null
 }];
 
 const XTRA={
+ "crotophaga-sulcirostris":{sw:[["#141418", "Plumaje"], ["#3A3248", "Brillo morado"]]},
+ "phimosus-infuscatus":{sw:[["#1E2622", "Plumaje"], ["#3E5A4B", "Brillo verde"], ["#C7656B", "Cara y pico"]]},
+ "ramphastos-sulfuratus":{sw:[["#141414", "Plumaje"], ["#F2DA2E", "Cara y pecho"], ["#7CC47A", "Pico"], ["#E8732A", "Franja del pico"], ["#C8202A", "Bajo la cola"]]},
+ "campylorhynchus-nuchalis":{sw:[["#2A2018", "Barras oscuras"], ["#F2EEE4", "Barras claras"], ["#C9B48A", "Corona"]]},
+ "myiarchus-sp":{sw:[["#5A5A50", "Dorso"], ["#C9CCC8", "Garganta y pecho"], ["#EEDC8A", "Vientre"]]},
  "progne-tapera":{sw:[["#6B5A4A","Dorso"],["#F2F0EA","Vientre"],["#8A6E55","Banda del pecho"]]},
  "caracara-cheriway":{sw:[["#1E1A16","Capucha"],["#E05A3A","Cara"],["#F2EEE4","Cuello"]]},
  "eudocimus-albus":{sw:[["#F6F4F0","Plumaje"],["#E2564E","Pico y cara"],["#141414","Puntas alares"]]},
@@ -357,6 +409,11 @@ const XTRA={
 };
 
 const HAB={
+ "crotophaga-sulcirostris":["Anda en grupos que se mueven juntos con vuelos cortos y torpes, y se posa en postes y troncos a vigilar el potrero.", "Postes y troncos de los potreros de San Jacinto."],
+ "phimosus-infuscatus":["Camina despacio por las orillas, metiendo el pico curvo en el barro y entre las piedras.", "Orillas de arroyos y potreros encharcados de San Jacinto."],
+ "ramphastos-sulfuratus":["Se mueve en parejas o grupos pequeños por las copas, saltando de rama en rama más que volando. Cuando vuela lo hace poco y en línea ondulada.", "Copas de los árboles frutales de San Jacinto, en los Montes de María."],
+ "campylorhynchus-nuchalis":["Anda en grupos ruidosos que recorren las ramas gruesas revisando la corteza y las grietas. Se oye antes de verse.", "Ramas gruesas con líquenes de los árboles de San Jacinto."],
+ "myiarchus-sp":["Se queda quieto en una percha a media altura, sobre un cable o una rama, y sale de repente a cazar un insecto.", "Cables y bordes de bosque de San Jacinto."],
  "progne-tapera":["Descansa en fila sobre cables y ramas secas y vuela bajo sobre el agua y los potreros. Anida en huecos, a menudo en nidos viejos de horneros.","Cables y ramas secas junto a las ciénagas de Arjona."],
  "caracara-cheriway":["Camina mucho por el suelo y planea bajo sobre playas y potreros buscando comida; a menudo sigue a los gallinazos hasta la carroña.","Cielo sobre la bahía y potreros abiertos."],
  "eudocimus-albus":["Anda en bandadas que se alimentan caminando en el barro y vuelan en fila o en V, alternando aleteos y planeos cortos.","Orillas fangosas y manglares; desde el paseo se ve sobre todo cuando pasa volando al atardecer."],
@@ -392,6 +449,11 @@ const HAB={
 };
 
 const PLACES={
+ "crotophaga-sulcirostris":["prado", "arboles"],
+ "phimosus-infuscatus":["humedal", "prado"],
+ "ramphastos-sulfuratus":["arboles"],
+ "campylorhynchus-nuchalis":["arboles"],
+ "myiarchus-sp":["arboles"],
  "progne-tapera":["cielo","humedal"],
  "caracara-cheriway":["cielo","prado"],
  "eudocimus-albus":["humedal","cielo"],
