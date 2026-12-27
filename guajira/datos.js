@@ -2,7 +2,7 @@
    Sitios: Camarones y Palomino (La Guajira), San Jacinto (Bolívar) y Lorica (Córdoba). Cada foto indica su sitio en "place". */
 const LUGAR = {
   nombre: "Costa Atlántica", corto: "la Costa Atlántica",
-  region: "la costa", hero: "fotos/flamenco.jpg"
+  region: "la costa", hero: "fotos/ramphastos.jpg"
 };
 const IMG = {}; for (const k of ["flamenco","flamenco2","rynchops","rufescens","thalasseus","pelecanus","pelecanusPL","pelecanus2","nannopterum","nannopterum2","caracara","albaPL","albaPL2","thulaPL","thulaPL3","thulaPL2","ramphastos","ramphastos2","phimosusSJ","myiarchus","bubulcusSJ","sulcirostrisSJ","nuchalis","nuchalis2","melanerpesSJ","machetornisLO","chaunaLO","chaunaLO2","albaLO","albaLO2","albaLO3"]) IMG[k]="fotos/"+k+".jpg";
 const CM = "Camarones y Palomino, La Guajira";
